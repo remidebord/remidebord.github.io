@@ -57,7 +57,17 @@ Check if the SSH connection is asking again for a password.
 ssh turtle
 ```
 
+### Switch off AppArmor
+
+Create the file `/etc/sysctl.d/60-apparmor-namespace.conf` and add the following:
+```sh
+kernel.apparmor_restrict_unprivileged_userns=0
+```
+
+and `reboot`.
+
 ### References
 - [How do i change the grub boot order](https://askubuntu.com/questions/100232/how-do-i-change-the-grub-boot-order)
 - [Change lid close behavior in Ubuntu](https://ubuntuhandbook.org/index.php/2020/05/lid-close-behavior-ubuntu-20-04/)
 - [Serveur OpenSSH](https://guide.ubuntu-fr.org/server/openssh-server.html)
+- [Ubuntu 24.04 release note - AppArmor](https://discourse.ubuntu.com/t/ubuntu-24-04-lts-noble-numbat-release-notes/39890#unprivileged-user-namespace-restrictions)
