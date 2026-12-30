@@ -64,6 +64,7 @@ exec tail -n +3 $0
 search --no-floppy --fs-uuid --set=usbswitch 32A6-E48D
 if [ -n "$usbswitch" ]; then
   set default=4
+  set timeout=0
 fi
 ```
 
