@@ -10,7 +10,9 @@ First, install [usbipd-win](https://github.com/dorssel/usbipd-win/releases) like
 
 Once done we can list the usb devices in powershell.
 ```shell
-PS C:\Users\Red> usbipd wsl list
+usbipd wsl list
+```
+```shell
 BUSID  VID:PID    DEVICE                                                        STATE
 1-3    046d:c083  Périphérique d’entrée USB                                     Not attached
 1-4    04d9:0180  Périphérique d’entrée USB                                     Not attached
@@ -22,12 +24,14 @@ BUSID  VID:PID    DEVICE                                                        
 
 And then attach the USB serial converter to WSL by using it's BUSID.
 ```shell
-PS C:\Users\Red> usbipd wsl attach --busid 1-9
+usbipd wsl attach --busid 1-9
 ```
 
 Now, you can check the USB devices connected on Linux side.
 ```shell
-red@DESKTOP-ATO322N:~$ lsusb
+lsusb
+```
+```shell
 Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 001 Device 002: ID 0403:6001 Future Technology Devices International, Ltd FT232 Serial (UART) IC
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
@@ -35,7 +39,9 @@ Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 
 Let's check if the interface appeared in `/dev`.
 ```shell
-red@DESKTOP-ATO322N:~$ ls /dev/ | grep ttyUSB
+ls /dev/ | grep ttyUSB
+```
+```shell
 ttyUSB0
 ```
 

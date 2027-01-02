@@ -14,23 +14,23 @@ Make sure you are connected to internet before installation.
 First we have to install git.
 
 ```sh
-$ sudo apt-get install git
+sudo apt-get install git
 ```
 
 Now we can install mspdebug (more easiest than msp430-gcc).
 
 ```sh
-$ sudo apt-get install mspdebug
+sudo apt-get install mspdebug
 ```
 
 The next step consist to prepare the development environment.
 
 ```sh
-$ sudo su
-$ apt-get install texinfo
-$ git clone git://mspgcc4.git.sourceforge.net/gitroot/mspgcc4/mspgcc4
+sudo su
+apt-get install texinfo
+git clone git://mspgcc4.git.sourceforge.net/gitroot/mspgcc4/mspgcc4
 
-$ cd mspgcc4 && perl buildgcc.pl
+cd mspgcc4 && perl buildgcc.pl
 ```
 
 Select the default choice (Between the bracket [..]), and after a long time you can found the toolchain installed in the default path: `/opt/msp430-gcc-4.4.5`
@@ -38,20 +38,20 @@ Select the default choice (Between the bracket [..]), and after a long time you 
 Get the OpenChronos from Github.
 
 ```sh
-$ git clone https://github.com/poelzi/OpenChronos.git
+git clone https://github.com/poelzi/OpenChronos.git
 ```
 
 Export the msp430 toolchain PATH, which permit to the terminal to find msp430-gcc.
 
 ```sh
-$ export PATH=$PATH:/opt/msp430-gcc-4.4.5/bin/
+export PATH=$PATH:/opt/msp430-gcc-4.4.5/bin/
 ```
 
 Go to Openchronos directory (cd), choose the modules for the firmware and build it.
 
 ```sh
-$ make config
-$ make
+make config
+make
 ```
 
 After you can found two files inside "build".
@@ -64,7 +64,7 @@ eZChronos.txt
 Now we can use mspdebug.
 
 ```sh
-$ sudo mspdebug rf2500
+sudo mspdebug rf2500
 ```
 
 Program the watch with the .elf or the .txt.

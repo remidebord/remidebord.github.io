@@ -41,7 +41,9 @@ git remote add origin git@github.com:remidebord/Ethereum-scan.git
 
 Could be checked with
 ```bash
-red@DESKTOP-QD37HPC:~/scripts$ git remote -v
+git remote -v
+```
+```bash
 origin  git@github.com:remidebord/Ethereum-scan.git (fetch)
 origin  git@github.com:remidebord/Ethereum-scan.git (push)
 ``` 

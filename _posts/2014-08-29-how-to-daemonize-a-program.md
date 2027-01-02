@@ -86,6 +86,8 @@ sudo /etc/init.d/myService stop
 If you want to launch your service at startup, you have just to create some init scripts by using this command.
 ```bash
 sudo update-rc.d myService defaults
+```
+```bash
  Adding system startup for /etc/init.d/myService ...
    /etc/rc0.d/K20myService -> ../init.d/myService 
    /etc/rc1.d/K20myService -> ../init.d/myService
@@ -129,9 +131,14 @@ Adapt the program path, save it, that's all !
 The service can be start or stop manually with these commands.
 ```bash
 sudo start myService
+```
+```bash
  myService start/running, process 1972
-
+```
+```bash
 sudo stop myService
+```
+```bash
  myService stop/waiting
 ```
 If you want to know the status of your service just run this.

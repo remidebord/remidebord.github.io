@@ -61,7 +61,7 @@ The next step consist to program the chip with avrdude.
 Open the commmand line, go to your project directory, and write this in order to see if the chip is alive:
 
 ```sh
-$ avrdude -p atmega328p -c avrisp -P com3 -b 19200
+avrdude -p atmega328p -c avrisp -P com3 -b 19200
 ```
 
 The command line return:
@@ -73,7 +73,7 @@ avrdude: AVR device initialized and ready to accept instructions Reading | #####
 Now we can program the chip:
 
 ```sh
-$ avrdude -p atmega328p -c avrisp -P com3 -b 19200 -U flash:w:test.hex
+avrdude -p atmega328p -c avrisp -P com3 -b 19200 -U flash:w:test.hex
 ```
 
 Tada! you can see your LED blink and these lines:

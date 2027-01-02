@@ -35,7 +35,9 @@ pip install git+https://github.com/openai/whisper.git
 It's pretty easy, you will need to indicate audio file(s), a model type, small, medium or large (larger is the model, more accurate will be the transcription, theorically...), and language used in the audio file.
 
 ```bash
-red@DESKTOP-QD37HPC:~$ whisper 'James Ray - You Remember The Face.mp3' --model medium --language English
+whisper 'James Ray - You Remember The Face.mp3' --model medium --language English
+```
+```bash
 [00:00.000 --> 00:10.000]  You remember the face of a friend
 [00:10.000 --> 00:18.000]  By the fun, by the fun that happened
 [00:18.000 --> 00:27.000]  And darling, I remember you, you, you
@@ -55,7 +57,9 @@ red@DESKTOP-QD37HPC:~$ whisper 'James Ray - You Remember The Face.mp3' --model m
 Transcription is printed, but Whisper will also put it in three different files (*.txt, *.srt, *.vtt).
 
 ```bash
-red@DESKTOP-QD37HPC:~$ ll
+ll
+```
+```bash
 ...
 -rw-r--r--  1 root root 5439620 Jan  7 17:05 'James Ray - You Remember The Face.mp3'
 -rw-r--r--  1 red  red     1054 Jan 10 00:09 'James Ray - You Remember The Face.mp3.srt'
