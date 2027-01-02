@@ -1,0 +1,31 @@
+<script>
+document.querySelectorAll('pre').forEach(pre => {
+  const wrap = document.createElement('div');
+  wrap.className = 'code-wrap';
+  pre.before(wrap);
+  wrap.append(pre);
+
+  const button = document.createElement('button');
+  const svg = d => `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">${d}</svg>`;
+  const copy = svg('<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>');
+  const ok = svg('<path d="M4 12l5 5L20 6"/>');
+  const error = svg('<path d="M6 6l12 12M18 6L6 18"/>');
+
+  button.type = 'button';
+  button.className = 'copy-button';
+  button.innerHTML = copy;
+  button.title = 'Copy';
+  button.setAttribute('aria-label', 'Copy code');
+  button.onclick = async () => {
+    const code = pre.querySelector('code') || pre;
+    try {
+      await navigator.clipboard.writeText(code.innerText);
+      button.innerHTML = ok;
+    } catch {
+      button.innerHTML = error;
+    }
+    setTimeout(() => button.innerHTML = copy, 2000);
+  };
+  wrap.append(button);
+});
+</script>

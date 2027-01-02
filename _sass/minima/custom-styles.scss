@@ -236,7 +236,7 @@ table th, table td {
 }
 
 /* custom Scrollbar */
-
+/*
 ::-webkit-scrollbar {
     width: 10px;
     background: var(--black-light-color);
@@ -245,7 +245,7 @@ table th, table td {
 ::-webkit-scrollbar-thumb {
     background: var(--black-light-plus-color);
 }
-
+*/
 /* tipue search bar */
 
 #tipue_search_input {
@@ -372,4 +372,30 @@ footer {
     width:100%;
     
     text-align:center;    
+}
+
+/* Copy button */
+
+.code-wrap { position: relative; }
+.code-wrap pre { padding-right: 3.5rem; }
+.code-wrap .copy-button {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    width: auto;
+    margin: 0;
+    padding: 5px 7px;
+    line-height: 0;
+    cursor: pointer;
+}
+
+pre {
+    overflow-x: auto;
+    scrollbar-color: #666 transparent;
+}
+
+pre, pre code {
+    white-space: pre;
+    word-break: normal;
+    word-wrap: normal;
 }
